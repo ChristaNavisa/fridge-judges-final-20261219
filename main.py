@@ -1,5 +1,6 @@
 import os
 
+# One line the fridge posts to the family group chat.
 LINE = (
     "Visit four, 2 AM: Dad bowed to the turkey leftovers, thanked them "
     "for their service, and ate the drumstick he hid from us at dinner."
